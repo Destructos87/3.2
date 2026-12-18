@@ -1,0 +1,20 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Notatnik.MainWindow"
+        Title="Notatnik"
+        Width="760" Height="520">
+    <Grid RowDefinitions="Auto,Auto,*,Auto,Auto" ColumnDefinitions="*" Margin="16">
+        <TextBlock Text="Notatnik" FontSize="24" FontWeight="Bold" Margin="0,0,0,12" />
+
+        <TextBox Name="TitleTextBox" Grid.Row="1" PlaceholderText="Tytuł notatki" Margin="0,0,0,8" />
+
+        <TextBox Name="ContentTextBox" Grid.Row="2"
+                 AcceptsReturn="True" TextWrapping="Wrap"
+                 PlaceholderText="Treść notatki" Margin="0,0,0,8" />
+
+        <Button Name="SaveButton" Grid.Row="3" Content="Zapisz notatkę"
+                HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" />
+
+        <TextBlock Name="StatusText" Grid.Row="4" Margin="0,8,0,0" />
+    </Grid>
+</Window>
